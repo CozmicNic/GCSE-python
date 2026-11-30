@@ -1,0 +1,5 @@
+def options():
+    print("Career Mode")
+    print("Tournament Mode")
+    print("Online Seasons")
+options()
