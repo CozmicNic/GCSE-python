@@ -1,0 +1,6 @@
+def menu():
+    print("1) Domination\n")
+    print("2) Team Deathmatch\n")
+    print("3) Headquarters\n")
+menu()
+display = int(input("Choose a number"))
