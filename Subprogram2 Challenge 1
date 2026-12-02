@@ -1,0 +1,12 @@
+def menu():
+    print("0 to exit")
+    print("1 for timetables")
+
+menu()
+userenter = int(input("enter your choice "))
+if userenter == 0:
+    print("bye!")
+elif userenter == 1:
+    def timetable():
+        choice = int(input("pick a number between 1 and 12 "))
+    timetable()    
