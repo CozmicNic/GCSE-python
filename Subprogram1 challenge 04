@@ -1,0 +1,23 @@
+def menu():
+    print("1) Creative")
+    print("2) Survival")
+    print("3) Hardcore")
+    print("4) Adventure")
+    print("5) Exit")
+
+menu()
+
+mode = int(input("Choose one: "))
+while mode < 1 or mode > 5:
+    print("Invalid please try again")
+    mode = int(input("Choose one: "))
+if mode == 1:
+    print("Creative selected")
+elif mode == 2:
+    print("Survival selected")
+elif mode == 3:
+    print("Hardcore selected")
+elif mode == 4:
+    print("Adventure selected")
+elif mode == 5:
+    print("Exiting..")
